@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Encuesta de Satisfacción</title>
+  <link rel="stylesheet" href="Examen_2.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Barra lateral -->
+    <aside class="sidebar">
+      <div class="brand">SPORTWORLD<span class="dot">✓</span></div>
+      <nav>
+        <a class="active" href="index.html">Inicio</a>
+        <a href="#">Encuestas</a>
+        <a href="#">Usuarios</a>
+        <a href="#">Planes</a>
+        <a href="#">Contactos</a>
+        <a href="#">Mi cuenta</a>
+      </nav>
+      <div class="sidebar-footer">© 2025</div>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="main">
+      <header class="topbar">
+        <h1>Encuesta de Satisfacción</h1>
+        <button class="publish">Publicar</button>
+      </header>
+
+      <!-- Opciones arriba (Crear, Configuración, etc.) -->
+      <div class="options-bar">
+        <a href="voley.html"><button class="option active">Crear</button></a>
+        <button class="option">Configuración</button>
+        <button class="option">Idiomas</button>
+        <button class="option">Vista previa</button>
+        <button class="option">Compartir</button>
+        <button class="option">Resultados</button>
+      </div>
+
+      <!-- Cuadro de encuesta -->
+      <section class="card preview">
+        <div class="card-header">
+          <span class="chip">Emoji</span>
+          <label class="toggle">
+            <input type="checkbox" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <h2 class="question">¿Cómo te atendimos hoy?</h2>
+
+        <form class="emoji-row" aria-label="Opciones de satisfacción">
+          <input type="radio" id="r1" name="satis" value="1">
+          <label for="r1" class="emoji emoji-1" title="Muy mal">😡</label>
+
+          <input type="radio" id="r2" name="satis" value="2">
+          <label for="r2" class="emoji emoji-2" title="Mal">😞</label>
+
+          <input type="radio" id="r3" name="satis" value="3">
+          <label for="r3" class="emoji emoji-3" title="Regular">😐</label>
+
+          <input type="radio" id="r4" name="satis" value="4">
+          <label for="r4" class="emoji emoji-4" title="Bien">🙂</label>
+
+          <input type="radio" id="r5" name="satis" value="5" checked>
+          <label for="r5" class="emoji emoji-5" title="Excelente">😄</label>
+        </form>
+
+        <div class="card-actions">
+          <button class="btn ghost">Cancelar</button>
+          <button class="btn primary">Guardar pregunta</button>
+        </div>
+      </section>
+
+      <!-- Lista de preguntas (ABAJO del todo) -->
+      <section class="opiniones">
+        <h3>Otras preguntas</h3>
+
+        <div class="list-item">
+          <div class="num">1</div>
+          <div class="text">¿Cómo calificas la relación precio-calidad?</div><input type="" name="">
+          <div class="icons">✎ ⚙</div>
+        </div>
+
+        <div class="list-item">
+          <div class="num">2</div>
+          <div class="text">Del 1 al 10, ¿qué tan probable es que nos recomiendes?</div><input type="" name="">
+          <div class="icons">✎ ⚙</div>
+        </div>
+
+        <div class="list-item">
+          <div class="num">3</div>
+          <div class="text">¿Te gustaría recibir promociones especiales?</div><input type="" name="">
+          <div class="icons">✎ ⚙</div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,175 @@
+body{
+   
+}
+
+}
+h3{
+
+}
+.formulario{
+    height: 188px;
+    width: 188px;
+    padding: 5px;
+    border:solid;
+    border-color: gray;
+    border-radius: 30px;
+}
+
+
+.formulario2{
+    height:188px ;
+    width:188px ;
+    padding: 5px;
+    border:solid;
+    border-color: gray;
+    border-radius: 30px;
+    margin-top: -365px;
+    margin-left: 225px;
+}
+
+
+
+.formulario3{
+    height: 188px;
+    width: 188px;
+    padding: 5px;
+    border:solid;
+    border-color: gray;
+    border-radius: 30px;
+    margin-top: -625px;
+    margin-left: 450px;
+}
+.formulario4{
+    height: 188px;
+    width: 188px;
+    padding: 5px;
+    border:solid;
+    border-color: gray;
+    border-radius: 30px;
+    margin-top: -645px;
+    margin-left: 670px;
+}
+
+.formulario5{
+    height: 188px;
+    width: 188px;
+    padding: 5px;
+    border:solid;
+    border-color: gray;
+    border-radius: 30px;
+    margin-top: -645px;
+    margin-left: 890px;
+}
+#ima1{
+    height: 50px;
+    width: 80px ;
+}
+
+#ima2{
+    height: 40px;
+    width: 70px ;
+}
+
+#ima3{
+    height: 50px;
+    width: 80px ;
+    margin-top: ;
+    margin-left:;
+    margin-right:;
+
+}
+.k{
+    width: 100%;
+    height: 800px;
+}
+
+
+
+
+.h2{
+  background: blue;
+  height: 80px;
+  margin-top: -1;
+  width: 100%;
+  margin-right: -0px;
+
+  
+  }
+a{
+    color: white;
+}
+.options-bar {
+  display: flex;
+  gap: 10px;
+  background-color: blue;
+  background: #AFC9DC;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 15px;
+  height: 70px;
+  padding-top: -15px;
+}
+.option {
+  background: gray;
+  border: none;
+  padding: 12px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.option.active,
+.option:hover {
+  color: black;
+
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #0d1b3d;
+    color: white;
+}
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #e63946;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #0d1b3d;
+    color: white;
+}
+section{
+    display: flex;
+    width: 100%;
+    height: 430px;
+}
+section img{
+    width: 0px;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: .8;
+    transition: .5s ease;
+}
+section img:hover{
+    cursor: crosshair;
+    width: 200px;
+    opacity: 1;
+    filter: contrast(120%);
+}
